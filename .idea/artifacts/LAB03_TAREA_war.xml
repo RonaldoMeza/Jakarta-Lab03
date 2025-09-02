@@ -1,0 +1,14 @@
+<component name="ArtifactManager">
+  <artifact type="war" name="LAB03-TAREA:war">
+    <output-path>$PROJECT_DIR$/target</output-path>
+    <properties id="maven-jee-properties">
+      <options>
+        <module>LAB03-TAREA</module>
+        <packaging>war</packaging>
+      </options>
+    </properties>
+    <root id="archive" name="LAB03-TAREA-1.0-SNAPSHOT.war">
+      <element id="artifact" artifact-name="LAB03-TAREA:war exploded" />
+    </root>
+  </artifact>
+</component>
